@@ -4,7 +4,6 @@ _EVM-Dex **Swap-Liquidity-Staking** Platform_ is a decentralized exchange (DEX) 
 Also can intergrate with other dex swap like wolfswap and uniswap so that provide users the best swap.
 
 
-![Untitled](https://github.com/user-attachments/assets/7d7a3a5b-e032-46e1-8978-3a24efc39ba7)
 
 
 ## Features
@@ -34,7 +33,7 @@ Frontend is opensource.
 To get more functions for frontend, swap & liquidity & staking smart contracts and liquidity-admin-managemant site, Feel free to contact Me!
 
 # 👨‍💻 Author
-### 📞 Telegram: [0xOpsDev](https://t.me/its0xopsdev)   
-https://t.me/its0xopsdev
+### 📞 Telegram: [RustElite](https://t.me/ajee1111)   
+https://t.me/ajee1111
 
 
