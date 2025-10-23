@@ -32,8 +32,3 @@ npm install
 Frontend is opensource.
 To get more functions for frontend, swap & liquidity & staking smart contracts and liquidity-admin-managemant site, Feel free to contact Me!
 
-# 👨‍💻 Author
-### 📞 Telegram: [RustElite](https://t.me/ajee1111)   
-https://t.me/ajee1111
-
-
